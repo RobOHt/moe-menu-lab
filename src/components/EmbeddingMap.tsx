@@ -112,6 +112,108 @@ export const EmbeddingMap: React.FC<EmbeddingMapProps> = ({
       .slice(0, 14);
   }, [focusNodeId, keptSet, propSet, blockedSet, contradictionSet]);
 
+  const placedLabels = useMemo(() => {
+    const scale = Math.sqrt(zoom);
+    const charW = 6.0 / scale;
+    const boxH = 13.0 / scale;
+    const boxes: { x0: number; x1: number; y0: number; y1: number }[] = [];
+    const placed: {
+      node: TaxonomyNode;
+      x: number;
+      y: number;
+      anchor: 'start' | 'end' | 'middle';
+      text: string;
+      isRed: boolean;
+      isBold: boolean;
+    }[] = [];
+
+    const ordered = [...labelNodes].sort((a, b) => {
+      const score = (n: TaxonomyNode) =>
+        (blockedSet.has(n.id) || contradictionSet.has(n.id) ? 3 : 0) +
+        (keptSet.has(n.id) ? 2 : 0) +
+        (focusNodeId === n.id ? 2 : 0);
+      return score(b) - score(a);
+    });
+
+    for (const node of ordered) {
+      const cx = toSvgX(node.x);
+      const cy = toSvgY(node.y);
+      const isRed = blockedSet.has(node.id) || contradictionSet.has(node.id);
+      const text = blockedSet.has(node.id) ? `✕ ${node.name}` : node.name;
+      const w = text.length * charW + 8 / scale;
+      const gap = 8 / scale;
+
+      const candidates: {
+        x: number;
+        y: number;
+        anchor: 'start' | 'end' | 'middle';
+        x0: number;
+        x1: number;
+        y0: number;
+        y1: number;
+      }[] = [
+        {
+          x: cx + gap,
+          y: cy + 3.5 / scale,
+          anchor: 'start',
+          x0: cx + gap,
+          x1: cx + gap + w,
+          y0: cy - boxH * 0.65,
+          y1: cy + boxH * 0.45,
+        },
+        {
+          x: cx - gap,
+          y: cy + 3.5 / scale,
+          anchor: 'end',
+          x0: cx - gap - w,
+          x1: cx - gap,
+          y0: cy - boxH * 0.65,
+          y1: cy + boxH * 0.45,
+        },
+        {
+          x: cx,
+          y: cy - 10 / scale,
+          anchor: 'middle',
+          x0: cx - w / 2,
+          x1: cx + w / 2,
+          y0: cy - 10 / scale - boxH,
+          y1: cy - 10 / scale,
+        },
+        {
+          x: cx,
+          y: cy + 16 / scale,
+          anchor: 'middle',
+          x0: cx - w / 2,
+          x1: cx + w / 2,
+          y0: cy + 16 / scale - boxH,
+          y1: cy + 16 / scale,
+        },
+      ];
+
+      for (const cand of candidates) {
+        const inside =
+          cand.x0 >= 4 && cand.x1 <= WIDTH - 4 && cand.y0 >= 4 && cand.y1 <= HEIGHT - 4;
+        const collides = boxes.some(
+          (b) => cand.x0 < b.x1 && cand.x1 > b.x0 && cand.y0 < b.y1 && cand.y1 > b.y0,
+        );
+        if (inside && !collides) {
+          boxes.push({ x0: cand.x0, x1: cand.x1, y0: cand.y0, y1: cand.y1 });
+          placed.push({
+            node,
+            x: cand.x,
+            y: cand.y,
+            anchor: cand.anchor,
+            text,
+            isRed,
+            isBold: keptSet.has(node.id) || isRed,
+          });
+          break;
+        }
+      }
+    }
+    return placed;
+  }, [labelNodes, zoom, blockedSet, contradictionSet, keptSet, focusNodeId]);
+
   return (
     <div className="map-frame">
       <div className="map-toolbar">
@@ -318,32 +420,26 @@ export const EmbeddingMap: React.FC<EmbeddingMapProps> = ({
             </g>
           )}
 
-          {/* Labels for active / highlighted nodes */}
-          {labelNodes.map((node) => {
-            const cx = toSvgX(node.x);
-            const cy = toSvgY(node.y);
-            const alignRight = node.x > 0.78;
-            const isRed = blockedSet.has(node.id) || contradictionSet.has(node.id);
-            return (
-              <text
-                key={`lbl-${node.id}`}
-                x={cx + (alignRight ? -8 / Math.sqrt(zoom) : 8 / Math.sqrt(zoom))}
-                y={cy + 3.5 / Math.sqrt(zoom)}
-                textAnchor={alignRight ? 'end' : 'start'}
-                fontSize={10.5 / Math.sqrt(zoom)}
-                fontWeight={keptSet.has(node.id) || isRed ? 700 : 500}
-                fill={isRed ? '#9E2418' : '#1D1C1A'}
-                style={{
-                  pointerEvents: 'none',
-                  paintOrder: 'stroke',
-                  stroke: '#FAF7F0',
-                  strokeWidth: 3 / Math.sqrt(zoom),
-                }}
-              >
-                {blockedSet.has(node.id) ? `✕ ${node.name}` : node.name}
-              </text>
-            );
-          })}
+          {/* Collision-free labels for active / highlighted nodes */}
+          {placedLabels.map((lbl) => (
+            <text
+              key={`lbl-${lbl.node.id}`}
+              x={lbl.x}
+              y={lbl.y}
+              textAnchor={lbl.anchor}
+              fontSize={10.5 / Math.sqrt(zoom)}
+              fontWeight={lbl.isBold ? 700 : 500}
+              fill={lbl.isRed ? '#9E2418' : '#1D1C1A'}
+              style={{
+                pointerEvents: 'none',
+                paintOrder: 'stroke',
+                stroke: '#FAF7F0',
+                strokeWidth: 3 / Math.sqrt(zoom),
+              }}
+            >
+              {lbl.text}
+            </text>
+          ))}
         </svg>
 
         {hovered && (

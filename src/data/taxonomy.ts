@@ -452,9 +452,9 @@ export const TAG_LEXICON: Record<string, string[]> = {
   'herbs-spices': ['basil', 'basilico', 'oregano', 'origano', 'garlic', 'aglio', 'rosemary', 'thyme', 'mint', 'cilantro', 'coriander', 'paprika', 'cinnamon', 'ginger', 'parsley', 'pepper'],
   'nuts-seeds': ['pistachio', 'pralines', 'almond', 'walnut', 'hazelnut', 'peanut', 'cashew', 'pecan', 'sesame', 'pine nut', 'seeds'],
   'plant-proteins': ['tofu', 'tempeh', 'seitan', 'lentil', 'chickpea', 'edamame', 'plant-based', 'beyond', 'impossible'],
-  'plant-based-cheese': ['vegan cheese', 'plant-based cheese', 'cashew cheese', 'dairy-free cheese'],
-  'plant-based-meat': ['plant-based meat', 'beyond burger', 'impossible burger', 'vegan sausage', 'plant mince'],
-  'plant-based-seafood': ['plant-based seafood', 'vegan tuna', 'vegan shrimp', 'banana blossom fish'],
+  'plant-based-cheese': ['cashew cheese', 'dairy-free cheese', 'vegan mozzarella', 'plant-based cheese'],
+  'plant-based-meat': ['beyond burger', 'impossible burger', 'plant-based meat', 'plant mince', 'meatless sausage'],
+  'plant-based-seafood': ['plant-based seafood', 'banana blossom fish', 'faux tuna', 'faux shrimp'],
   tofu: ['tofu', 'silken tofu', 'crispy tofu', 'mapo tofu'],
   vegetables: ['vegetable', 'vegetables', 'onion', 'zwiebeln', 'tomato', 'pomodoro', 'potato', 'patatas', 'cabbage', 'rotkohl', 'peas', 'broccoli', 'friarielli', 'lettuce', 'spinach', 'pepper', 'mushroom'],
 

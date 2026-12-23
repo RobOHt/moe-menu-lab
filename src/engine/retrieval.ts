@@ -445,6 +445,56 @@ export function runHybridRetrieval(
       };
     }
 
+    // Avoid emitting plant-based-meat / plant-based-seafood / plant-based-cheese on plain vegan tofu/veg dishes without an analog substitute cue
+    if (
+      node.id === 'plant-based-meat' &&
+      !/\b(beyond|impossible|plant-based meat|vegan sausage|meatless|faux meat|plant mince)\b/i.test(itemBodyNorm)
+    ) {
+      return {
+        nodeId: node.id,
+        name: node.name,
+        facet: node.facet,
+        bm25Score,
+        semanticScore,
+        fusedScore,
+        kept: false,
+        judgeReason: 'Rejected: no meat-analog ingredient present',
+        matchedTerms,
+      };
+    }
+    if (
+      node.id === 'plant-based-seafood' &&
+      !/\b(plant-based seafood|vegan tuna|vegan shrimp|banana blossom|faux fish|faux shrimp)\b/i.test(itemBodyNorm)
+    ) {
+      return {
+        nodeId: node.id,
+        name: node.name,
+        facet: node.facet,
+        bm25Score,
+        semanticScore,
+        fusedScore,
+        kept: false,
+        judgeReason: 'Rejected: no seafood-analog ingredient present',
+        matchedTerms,
+      };
+    }
+    if (
+      node.id === 'plant-based-cheese' &&
+      !/\b(vegan cheese|cashew cheese|dairy-free cheese|plant-based cheese|vegan mozzarella)\b/i.test(itemBodyNorm)
+    ) {
+      return {
+        nodeId: node.id,
+        name: node.name,
+        facet: node.facet,
+        bm25Score,
+        semanticScore,
+        fusedScore,
+        kept: false,
+        judgeReason: 'Rejected: no dairy-free cheese analog present',
+        matchedTerms,
+      };
+    }
+
     // Prevent cooking-sauce mentions (e.g. "in red wine sauce", "beer-battered cod") from tagging food dishes as beverages
     if (
       node.facet === 'beverage' &&
