@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "beer-cider",
+    "name": "Beer & Cider",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.2046,
+    "y": 0.1351
+  },
+  {
+    "id": "beer",
+    "name": "Beer",
+    "facet": "beverage",
+    "parent": "beer-cider",
+    "x": 0.1801,
+    "y": 0.1528
+  },
+  {
+    "id": "ale",
+    "name": "Ale",
+    "facet": "beverage",
+    "parent": "beer",
+    "x": 0.1685,
+    "y": 0.13
+  },
+  {
+    "id": "lager",
+    "name": "Lager",
+    "facet": "beverage",
+    "parent": "beer",
+    "x": 0.147,
+    "y": 0.1741
+  },
+  {
+    "id": "non-alcoholic-beer",
+    "name": "Non-Alcoholic Beer",
+    "facet": "beverage",
+    "parent": "beer",
+    "x": 0.2274,
+    "y": 0.181
+  },
+  {
+    "id": "other-beer",
+    "name": "Other Beer",
+    "facet": "beverage",
+    "parent": "beer",
+    "x": 0.149,
+    "y": 0.1416
+  },
+  {
+    "id": "cider",
+    "name": "Cider",
+    "facet": "beverage",
+    "parent": "beer-cider",
+    "x": 0.1727,
+    "y": 0.1648
+  },
+  {
+    "id": "hard-seltzer",
+    "name": "Hard Seltzer",
+    "facet": "beverage",
+    "parent": "beer-cider",
+    "x": 0.1932,
+    "y": 0.1777
+  },
+  {
+    "id": "cocktails",
+    "name": "Cocktails",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.0,
+    "y": 0.3749
+  },
+  {
+    "id": "mocktails",
+    "name": "Mocktails",
+    "facet": "beverage",
+    "parent": "cocktails",
+    "x": 0.1876,
+    "y": 0.2688
+  },
+  {
+    "id": "dairy-yogurt-drinks",
+    "name": "Dairy & Yogurt Drinks",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.2594,
+    "y": 0.2844
+  },
+  {
+    "id": "milkshake",
+    "name": "Milkshake",
+    "facet": "beverage",
+    "parent": "dairy-yogurt-drinks",
+    "x": 0.2613,
+    "y": 0.2967
+  },
+  {
+    "id": "hot-drinks",
+    "name": "Hot Drinks",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.0752,
+    "y": 0.4657
+  },
+  {
+    "id": "espresso-based-drinks",
+    "name": "Espresso Based Drinks",
+    "facet": "beverage",
+    "parent": "hot-drinks",
+    "x": 0.1108,
+    "y": 0.4457
+  },
+  {
+    "id": "hot-brewed-coffee",
+    "name": "Hot Brewed Coffee",
+    "facet": "beverage",
+    "parent": "hot-drinks",
+    "x": 0.11,
+    "y": 0.4796
+  },
+  {
+    "id": "hot-chocolate",
+    "name": "Hot Chocolate",
+    "facet": "beverage",
+    "parent": "hot-drinks",
+    "x": 0.0777,
+    "y": 0.475
+  },
+  {
+    "id": "hot-tea",
+    "name": "Hot Tea",
+    "facet": "beverage",
+    "parent": "hot-drinks",
+    "x": 0.078,
+    "y": 0.4461
+  },
+  {
+    "id": "iced-frozen-coffee",
+    "name": "Iced & Frozen Coffee",
+    "facet": "beverage",
+    "parent": "hot-drinks",
+    "x": 0.1232,
+    "y": 0.4702
+  },
+  {
+    "id": "juices-smoothies",
+    "name": "Juices & Smoothies",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.3322,
+    "y": 0.3703
+  },
+  {
+    "id": "juice",
+    "name": "Juice",
+    "facet": "beverage",
+    "parent": "juices-smoothies",
+    "x": 0.3154,
+    "y": 0.3638
+  },
+  {
+    "id": "smoothie",
+    "name": "Smoothie",
+    "facet": "beverage",
+    "parent": "juices-smoothies",
+    "x": 0.3411,
+    "y": 0.3759
+  },
+  {
+    "id": "soft-drinks",
+    "name": "Soft Drinks",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.0254,
+    "y": 0.3738
+  },
+  {
+    "id": "iced-tea",
+    "name": "Iced Tea",
+    "facet": "beverage",
+    "parent": "soft-drinks",
+    "x": 0.0639,
+    "y": 0.4067
+  },
+  {
+    "id": "lemonade",
+    "name": "Lemonade",
+    "facet": "beverage",
+    "parent": "soft-drinks",
+    "x": 0.0594,
+    "y": 0.3834
+  },
+  {
+    "id": "soda",
+    "name": "Soda",
+    "facet": "beverage",
+    "parent": "soft-drinks",
+    "x": 0.0384,
+    "y": 0.3751
+  },
+  {
+    "id": "sparkling-water",
+    "name": "Sparkling Water",
+    "facet": "beverage",
+    "parent": "soft-drinks",
+    "x": 0.0654,
+    "y": 0.3651
+  },
+  {
+    "id": "sport-energy-drink",
+    "name": "Sport & Energy Drink",
+    "facet": "beverage",
+    "parent": "soft-drinks",
+    "x": 0.038,
+    "y": 0.3453
+  },
+  {
+    "id": "spirits-liqueurs",
+    "name": "Spirits & Liqueurs",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.7818,
+    "y": 0.2442
+  },
+  {
+    "id": "non-alcoholic-spirits",
+    "name": "Non-Alcoholic Spirits",
+    "facet": "beverage",
+    "parent": "spirits-liqueurs",
+    "x": 0.7618,
+    "y": 0.2447
+  },
+  {
+    "id": "wine",
+    "name": "Wine",
+    "facet": "beverage",
+    "parent": null,
+    "x": 0.9631,
+    "y": 0.2413
+  },
+  {
+    "id": "dessert-fortified-wine",
+    "name": "Dessert & Fortified Wine",
+    "facet": "beverage",
+    "parent": "wine",
+    "x": 0.951,
+    "y": 0.2208
+  },
+  {
+    "id": "red-wine",
+    "name": "Red Wine",
+    "facet": "beverage",
+    "parent": "wine",
+    "x": 0.9709,
+    "y": 0.2595
+  },
+  {
+    "id": "rose-wine",
+    "name": "Ros\u00e9 Wine",
+    "facet": "beverage",
+    "parent": "wine",
+    "x": 0.9506,
+    "y": 0.2545
+  },
+  {
+    "id": "sparkling-wine",
+    "name": "Sparkling Wine",
+    "facet": "beverage",
+    "parent": "wine",
+    "x": 1.0,
+    "y": 0.2443
+  },
+  {
+    "id": "white-wine",
+    "name": "White Wine",
+    "facet": "beverage",
+    "parent": "wine",
+    "x": 0.9864,
+    "y": 0.2591
+  },
+  {
+    "id": "afghan",
+    "name": "Afghan",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7619,
+    "y": 0.4222
+  },
+  {
+    "id": "african",
+    "name": "African",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6065,
+    "y": 0.6847
+  },
+  {
+    "id": "americas",
+    "name": "Americas",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.5956,
+    "y": 0.5795
+  },
+  {
+    "id": "american",
+    "name": "American",
+    "facet": "cuisine",
+    "parent": "americas",
+    "x": 0.6092,
+    "y": 0.6052
+  },
+  {
+    "id": "argentinian",
+    "name": "Argentinian",
+    "facet": "cuisine",
+    "parent": "americas",
+    "x": 0.6039,
+    "y": 0.555
+  },
+  {
+    "id": "brazilian",
+    "name": "Brazilian",
+    "facet": "cuisine",
+    "parent": "americas",
+    "x": 0.5998,
+    "y": 0.5338
+  },
+  {
+    "id": "colombian",
+    "name": "Colombian",
+    "facet": "cuisine",
+    "parent": "americas",
+    "x": 0.5714,
+    "y": 0.5567
+  },
+  {
+    "id": "mexican",
+    "name": "Mexican",
+    "facet": "cuisine",
+    "parent": "americas",
+    "x": 0.612,
+    "y": 0.579
+  },
+  {
+    "id": "peruvian",
+    "name": "Peruvian",
+    "facet": "cuisine",
+    "parent": "americas",
+    "x": 0.6252,
+    "y": 0.5529
+  },
+  {
+    "id": "venezuelan",
+    "name": "Venezuelan",
+    "facet": "cuisine",
+    "parent": "americas",
+    "x": 0.5706,
+    "y": 0.57
+  },
+  {
+    "id": "bangladeshi",
+    "name": "Bangladeshi",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7715,
+    "y": 0.4206
+  },
+  {
+    "id": "british",
+    "name": "British",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6048,
+    "y": 0.4638
+  },
+  {
+    "id": "chinese",
+    "name": "Chinese",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6384,
+    "y": 0.3253
+  },
+  {
+    "id": "filipino",
+    "name": "Filipino",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6686,
+    "y": 0.3943
+  },
+  {
+    "id": "french",
+    "name": "French",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7298,
+    "y": 0.4812
+  },
+  {
+    "id": "german",
+    "name": "German",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6472,
+    "y": 0.4646
+  },
+  {
+    "id": "greek",
+    "name": "Greek",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6335,
+    "y": 0.4336
+  },
+  {
+    "id": "indian",
+    "name": "Indian",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7144,
+    "y": 0.3409
+  },
+  {
+    "id": "indonesian",
+    "name": "Indonesian",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6917,
+    "y": 0.3605
+  },
+  {
+    "id": "italian",
+    "name": "Italian",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7067,
+    "y": 0.5952
+  },
+  {
+    "id": "japanese",
+    "name": "Japanese",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.5685,
+    "y": 0.3732
+  },
+  {
+    "id": "korean",
+    "name": "Korean",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6388,
+    "y": 0.3796
+  },
+  {
+    "id": "malaysian",
+    "name": "Malaysian",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6803,
+    "y": 0.3558
+  },
+  {
+    "id": "middle-eastern",
+    "name": "Middle Eastern",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6067,
+    "y": 0.6978
+  },
+  {
+    "id": "nepalese",
+    "name": "Nepalese",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7294,
+    "y": 0.3967
+  },
+  {
+    "id": "pakistani",
+    "name": "Pakistani",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7379,
+    "y": 0.4126
+  },
+  {
+    "id": "polish",
+    "name": "Polish",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.646,
+    "y": 0.4315
+  },
+  {
+    "id": "portuguese",
+    "name": "Portuguese",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.5988,
+    "y": 0.4944
+  },
+  {
+    "id": "russian",
+    "name": "Russian",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7085,
+    "y": 0.4745
+  },
+  {
+    "id": "scandinavian",
+    "name": "Scandinavian",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6711,
+    "y": 0.4447
+  },
+  {
+    "id": "singaporean",
+    "name": "Singaporean",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6648,
+    "y": 0.3699
+  },
+  {
+    "id": "spanish",
+    "name": "Spanish",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6325,
+    "y": 0.4964
+  },
+  {
+    "id": "sri-lankan",
+    "name": "Sri Lankan",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.7507,
+    "y": 0.3779
+  },
+  {
+    "id": "thai",
+    "name": "Thai",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6849,
+    "y": 0.3217
+  },
+  {
+    "id": "vietnamese",
+    "name": "Vietnamese",
+    "facet": "cuisine",
+    "parent": null,
+    "x": 0.6413,
+    "y": 0.3392
+  },
+  {
+    "id": "dairy-free",
+    "name": "Dairy-Free",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.2997,
+    "y": 0.238
+  },
+  {
+    "id": "glp-1-friendly",
+    "name": "GLP-1 Friendly",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.8485,
+    "y": 0.5695
+  },
+  {
+    "id": "gluten-free",
+    "name": "Gluten-Free",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.3086,
+    "y": 0.2333
+  },
+  {
+    "id": "gut-health",
+    "name": "Gut Health",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.8416,
+    "y": 0.5533
+  },
+  {
+    "id": "halal",
+    "name": "Halal",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.3128,
+    "y": 0.0053
+  },
+  {
+    "id": "high-fibre",
+    "name": "High Fibre",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.8174,
+    "y": 0.5217
+  },
+  {
+    "id": "high-protein",
+    "name": "High Protein",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.8207,
+    "y": 0.528
+  },
+  {
+    "id": "kosher",
+    "name": "Kosher",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.4816,
+    "y": 0.17
+  },
+  {
+    "id": "low-alcohol",
+    "name": "Low Alcohol",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.8527,
+    "y": 0.5131
+  },
+  {
+    "id": "plant-based",
+    "name": "Plant-Based",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.3983,
+    "y": 0.1586
+  },
+  {
+    "id": "vegan",
+    "name": "Vegan",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.4952,
+    "y": 0.2995
+  },
+  {
+    "id": "vegetarian",
+    "name": "Vegetarian",
+    "facet": "dietary",
+    "parent": null,
+    "x": 0.4878,
+    "y": 0.2964
+  },
+  {
+    "id": "breads-flatbreads",
+    "name": "Breads & Flatbreads",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4906,
+    "y": 0.4745
+  },
+  {
+    "id": "breakfast-brunch",
+    "name": "Breakfast & Brunch",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.2942,
+    "y": 0.6057
+  },
+  {
+    "id": "breakfast-bakery",
+    "name": "Breakfast Bakery",
+    "facet": "dish",
+    "parent": "breakfast-brunch",
+    "x": 0.2722,
+    "y": 0.6035
+  },
+  {
+    "id": "breakfast-bowl",
+    "name": "Breakfast Bowl",
+    "facet": "dish",
+    "parent": "breakfast-brunch",
+    "x": 0.2922,
+    "y": 0.5929
+  },
+  {
+    "id": "breakfast-starch",
+    "name": "Breakfast Starch",
+    "facet": "dish",
+    "parent": "breakfast-brunch",
+    "x": 0.2813,
+    "y": 0.6219
+  },
+  {
+    "id": "charcuterie-board",
+    "name": "Charcuterie Board",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4659,
+    "y": 0.2438
+  },
+  {
+    "id": "cheese-dishes-plates",
+    "name": "Cheese Dishes & Plates",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4916,
+    "y": 0.5106
+  },
+  {
+    "id": "chicken-poultry-dishes",
+    "name": "Chicken & Poultry Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6155,
+    "y": 0.1844
+  },
+  {
+    "id": "fried-chicken",
+    "name": "Fried Chicken",
+    "facet": "dish",
+    "parent": "chicken-poultry-dishes",
+    "x": 0.6048,
+    "y": 0.1722
+  },
+  {
+    "id": "wings",
+    "name": "Wings",
+    "facet": "dish",
+    "parent": "chicken-poultry-dishes",
+    "x": 0.5957,
+    "y": 0.1364
+  },
+  {
+    "id": "bone-in-wings",
+    "name": "Bone-In Wings",
+    "facet": "dish",
+    "parent": "wings",
+    "x": 0.594,
+    "y": 0.1153
+  },
+  {
+    "id": "boneless-wings",
+    "name": "Boneless Wings",
+    "facet": "dish",
+    "parent": "wings",
+    "x": 0.5879,
+    "y": 0.1236
+  },
+  {
+    "id": "curries",
+    "name": "Curries",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6932,
+    "y": 0.3065
+  },
+  {
+    "id": "desserts",
+    "name": "Desserts",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.1991,
+    "y": 0.4937
+  },
+  {
+    "id": "brownie-bar",
+    "name": "Brownie & Bar",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.266,
+    "y": 0.5531
+  },
+  {
+    "id": "cake",
+    "name": "Cake",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.2203,
+    "y": 0.4943
+  },
+  {
+    "id": "cookie",
+    "name": "Cookie",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.2605,
+    "y": 0.4825
+  },
+  {
+    "id": "cupcakes",
+    "name": "Cupcakes",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.2558,
+    "y": 0.5024
+  },
+  {
+    "id": "doughnuts",
+    "name": "Doughnuts",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.2783,
+    "y": 0.4894
+  },
+  {
+    "id": "ice-cream-frozen-desserts",
+    "name": "Ice Cream & Frozen Desserts",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.1738,
+    "y": 0.481
+  },
+  {
+    "id": "mousse-pudding-flan",
+    "name": "Mousse, Pudding & Flan",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.2201,
+    "y": 0.4557
+  },
+  {
+    "id": "pie",
+    "name": "Pie",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.2746,
+    "y": 0.4554
+  },
+  {
+    "id": "tart",
+    "name": "Tart",
+    "facet": "dish",
+    "parent": "desserts",
+    "x": 0.2357,
+    "y": 0.4756
+  },
+  {
+    "id": "dips-spreads",
+    "name": "Dips & Spreads",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4658,
+    "y": 0.4399
+  },
+  {
+    "id": "dumplings",
+    "name": "Dumplings",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6155,
+    "y": 0.2836
+  },
+  {
+    "id": "egg-dishes",
+    "name": "Egg Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.3421,
+    "y": 0.609
+  },
+  {
+    "id": "grain-bowls-dishes",
+    "name": "Grain Bowls & Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6756,
+    "y": 0.1838
+  },
+  {
+    "id": "gratins",
+    "name": "Gratins",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.5687,
+    "y": 0.4823
+  },
+  {
+    "id": "handhelds",
+    "name": "Handhelds",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.3606,
+    "y": 0.0282
+  },
+  {
+    "id": "burger",
+    "name": "Burger",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.4696,
+    "y": 0.0413
+  },
+  {
+    "id": "burrito",
+    "name": "Burrito",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.4368,
+    "y": 0.0988
+  },
+  {
+    "id": "cold-sandwich",
+    "name": "Cold Sandwich",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.5254,
+    "y": 0.0
+  },
+  {
+    "id": "hot-dog",
+    "name": "Hot Dog",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.433,
+    "y": 0.1081
+  },
+  {
+    "id": "hot-sandwich",
+    "name": "Hot Sandwich",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.522,
+    "y": 0.0035
+  },
+  {
+    "id": "kebab",
+    "name": "Kebab",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.471,
+    "y": 0.0049
+  },
+  {
+    "id": "quesadilla",
+    "name": "Quesadilla",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.3506,
+    "y": 0.0302
+  },
+  {
+    "id": "taco",
+    "name": "Taco",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.4603,
+    "y": 0.0576
+  },
+  {
+    "id": "wrap",
+    "name": "Wrap",
+    "facet": "dish",
+    "parent": "handhelds",
+    "x": 0.4694,
+    "y": 0.0221
+  },
+  {
+    "id": "meat-dishes",
+    "name": "Meat Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4171,
+    "y": 0.5858
+  },
+  {
+    "id": "barbecue",
+    "name": "Barbecue",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4482,
+    "y": 0.6026
+  },
+  {
+    "id": "beef-dishes",
+    "name": "Beef Dishes",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4046,
+    "y": 0.6092
+  },
+  {
+    "id": "mixed-grill",
+    "name": "Mixed Grill",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4467,
+    "y": 0.1686
+  },
+  {
+    "id": "pork-dishes",
+    "name": "Pork Dishes",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4337,
+    "y": 0.5866
+  },
+  {
+    "id": "roast-dinner-carvery",
+    "name": "Roast Dinner & Carvery",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4368,
+    "y": 0.6678
+  },
+  {
+    "id": "sausages",
+    "name": "Sausages",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4533,
+    "y": 0.6211
+  },
+  {
+    "id": "steak",
+    "name": "Steak",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4164,
+    "y": 0.6122
+  },
+  {
+    "id": "stir-fry",
+    "name": "Stir-Fry",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.5777,
+    "y": 0.2081
+  },
+  {
+    "id": "surf-turf",
+    "name": "Surf & Turf",
+    "facet": "dish",
+    "parent": "meat-dishes",
+    "x": 0.4267,
+    "y": 0.6661
+  },
+  {
+    "id": "mezze",
+    "name": "Mezze",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4565,
+    "y": 0.1819
+  },
+  {
+    "id": "nachos",
+    "name": "Nachos",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.3245,
+    "y": 0.0236
+  },
+  {
+    "id": "noodle-dishes",
+    "name": "Noodle Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6468,
+    "y": 0.2413
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.7129,
+    "y": 0.6097
+  },
+  {
+    "id": "filled-pasta",
+    "name": "Filled Pasta",
+    "facet": "dish",
+    "parent": "pasta",
+    "x": 0.4424,
+    "y": 0.2019
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6955,
+    "y": 0.577
+  },
+  {
+    "id": "platters",
+    "name": "Platters",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.479,
+    "y": 0.2028
+  },
+  {
+    "id": "rice-dishes",
+    "name": "Rice Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6745,
+    "y": 0.206
+  },
+  {
+    "id": "salads",
+    "name": "Salads",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.7084,
+    "y": 0.7185
+  },
+  {
+    "id": "deli-salad",
+    "name": "Deli Salad",
+    "facet": "dish",
+    "parent": "salads",
+    "x": 0.7088,
+    "y": 0.7352
+  },
+  {
+    "id": "green-salad",
+    "name": "Green Salad",
+    "facet": "dish",
+    "parent": "salads",
+    "x": 0.719,
+    "y": 0.7169
+  },
+  {
+    "id": "savoury-bakes-casseroles",
+    "name": "Savoury Bakes & Casseroles",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.9007,
+    "y": 0.4123
+  },
+  {
+    "id": "savoury-pancakes",
+    "name": "Savoury Pancakes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.9094,
+    "y": 0.418
+  },
+  {
+    "id": "seafood-dishes",
+    "name": "Seafood Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4068,
+    "y": 0.531
+  },
+  {
+    "id": "fish-dish",
+    "name": "Fish Dish",
+    "facet": "dish",
+    "parent": "seafood-dishes",
+    "x": 0.3931,
+    "y": 0.5205
+  },
+  {
+    "id": "shellfish-dish",
+    "name": "Shellfish Dish",
+    "facet": "dish",
+    "parent": "seafood-dishes",
+    "x": 0.4071,
+    "y": 0.5184
+  },
+  {
+    "id": "side-condiments-sauces",
+    "name": "Side Condiments & Sauces",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.6846,
+    "y": 0.0795
+  },
+  {
+    "id": "sides",
+    "name": "Sides",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.7018,
+    "y": 0.0912
+  },
+  {
+    "id": "fried-non-potato-sides",
+    "name": "Fried Non-Potato Sides",
+    "facet": "dish",
+    "parent": "sides",
+    "x": 0.743,
+    "y": 0.0929
+  },
+  {
+    "id": "fried-potato-sides",
+    "name": "Fried Potato Sides",
+    "facet": "dish",
+    "parent": "sides",
+    "x": 0.7295,
+    "y": 0.0861
+  },
+  {
+    "id": "grain-starch-sides",
+    "name": "Grain & Starch Sides",
+    "facet": "dish",
+    "parent": "sides",
+    "x": 0.701,
+    "y": 0.1487
+  },
+  {
+    "id": "non-fried-potato-sides",
+    "name": "Non-Fried Potato Sides",
+    "facet": "dish",
+    "parent": "sides",
+    "x": 0.7343,
+    "y": 0.1028
+  },
+  {
+    "id": "vegetable-sides",
+    "name": "Vegetable Sides",
+    "facet": "dish",
+    "parent": "sides",
+    "x": 0.7338,
+    "y": 0.1282
+  },
+  {
+    "id": "snacks",
+    "name": "Snacks",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.3514,
+    "y": 0.4213
+  },
+  {
+    "id": "soups",
+    "name": "Soups",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.2052,
+    "y": 0.366
+  },
+  {
+    "id": "cold-soup",
+    "name": "Cold Soup",
+    "facet": "dish",
+    "parent": "soups",
+    "x": 0.1954,
+    "y": 0.5649
+  },
+  {
+    "id": "hot-soup",
+    "name": "Hot Soup",
+    "facet": "dish",
+    "parent": "soups",
+    "x": 0.1996,
+    "y": 0.3639
+  },
+  {
+    "id": "stews",
+    "name": "Stews",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.2487,
+    "y": 0.3844
+  },
+  {
+    "id": "stuffed-vegetables",
+    "name": "Stuffed Vegetables",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4107,
+    "y": 0.248
+  },
+  {
+    "id": "sushi-sashimi",
+    "name": "Sushi & Sashimi",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.5684,
+    "y": 0.3582
+  },
+  {
+    "id": "tapas-small-plates",
+    "name": "Tapas & Small Plates",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.8751,
+    "y": 0.3942
+  },
+  {
+    "id": "vegetable-dishes",
+    "name": "Vegetable Dishes",
+    "facet": "dish",
+    "parent": null,
+    "x": 0.4789,
+    "y": 0.2739
+  },
+  {
+    "id": "floral",
+    "name": "Floral",
+    "facet": "flavor",
+    "parent": null,
+    "x": 0.9045,
+    "y": 0.2727
+  },
+  {
+    "id": "smoky",
+    "name": "Smoky",
+    "facet": "flavor",
+    "parent": null,
+    "x": 0.4143,
+    "y": 0.3479
+  },
+  {
+    "id": "sour",
+    "name": "Sour",
+    "facet": "flavor",
+    "parent": null,
+    "x": 0.4298,
+    "y": 0.3526
+  },
+  {
+    "id": "spicy",
+    "name": "Spicy",
+    "facet": "flavor",
+    "parent": null,
+    "x": 0.3972,
+    "y": 0.4127
+  },
+  {
+    "id": "swicy",
+    "name": "Swicy",
+    "facet": "flavor",
+    "parent": null,
+    "x": 0.3784,
+    "y": 0.3828
+  },
+  {
+    "id": "tropical",
+    "name": "Tropical",
+    "facet": "flavor",
+    "parent": null,
+    "x": 0.8544,
+    "y": 0.2906
+  },
+  {
+    "id": "umami",
+    "name": "Umami",
+    "facet": "flavor",
+    "parent": null,
+    "x": 0.5544,
+    "y": 0.3792
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.4951,
+    "y": 0.5003
+  },
+  {
+    "id": "dairy",
+    "name": "Dairy",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.2738,
+    "y": 0.2749
+  },
+  {
+    "id": "fruit",
+    "name": "Fruit",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.865,
+    "y": 0.2873
+  },
+  {
+    "id": "grains",
+    "name": "Grains",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.6907,
+    "y": 0.1669
+  },
+  {
+    "id": "herbs-spices",
+    "name": "Herbs & Spices",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.4034,
+    "y": 0.4188
+  },
+  {
+    "id": "nuts-seeds",
+    "name": "Nuts & Seeds",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.3162,
+    "y": 0.4747
+  },
+  {
+    "id": "plant-proteins",
+    "name": "Plant Proteins",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.2931,
+    "y": 0.069
+  },
+  {
+    "id": "plant-based-cheese",
+    "name": "Plant-Based Cheese",
+    "facet": "ingredient",
+    "parent": "plant-proteins",
+    "x": 0.3348,
+    "y": 0.1736
+  },
+  {
+    "id": "plant-based-meat",
+    "name": "Plant-Based Meat",
+    "facet": "ingredient",
+    "parent": "plant-proteins",
+    "x": 0.3508,
+    "y": 0.1675
+  },
+  {
+    "id": "plant-based-seafood",
+    "name": "Plant-Based Seafood",
+    "facet": "ingredient",
+    "parent": "plant-proteins",
+    "x": 0.3348,
+    "y": 0.1611
+  },
+  {
+    "id": "tofu",
+    "name": "Tofu",
+    "facet": "ingredient",
+    "parent": "plant-proteins",
+    "x": 0.2976,
+    "y": 0.0735
+  },
+  {
+    "id": "vegetables",
+    "name": "Vegetables",
+    "facet": "ingredient",
+    "parent": null,
+    "x": 0.7467,
+    "y": 0.1569
+  },
+  {
+    "id": "buffet",
+    "name": "Buffet",
+    "facet": "menu-format",
+    "parent": null,
+    "x": 0.3872,
+    "y": 0.3076
+  },
+  {
+    "id": "catering-family-style",
+    "name": "Catering & Family Style",
+    "facet": "menu-format",
+    "parent": null,
+    "x": 0.4161,
+    "y": 0.6969
+  },
+  {
+    "id": "grab-go",
+    "name": "Grab & Go",
+    "facet": "menu-format",
+    "parent": null,
+    "x": 0.3729,
+    "y": 0.3092
+  },
+  {
+    "id": "kids-items",
+    "name": "Kids Items",
+    "facet": "menu-format",
+    "parent": null,
+    "x": 0.4888,
+    "y": 0.3296
+  },
+  {
+    "id": "prefixe-set-menus",
+    "name": "Prefixe & Set Menus",
+    "facet": "menu-format",
+    "parent": null,
+    "x": 0.4868,
+    "y": 0.3576
+  }
+]
